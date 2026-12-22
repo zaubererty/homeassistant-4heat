@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "4Heat-Ofen einrichten",
+        "data": {
+          "host": "IP-Adresse",
+          "name": "Gerätename",
+          "mode": "Älterer Befehlsmodus"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum Gerät nicht möglich",
+      "invalid_auth": "Ungültige Zugangsdaten",
+      "unknown": "Ein unbekannter Fehler ist aufgetreten."
+    },
+    "abort": {
+      "already_configured": "Dieses Gerät ist bereits eingerichtet."
+    }
+  }
+}
